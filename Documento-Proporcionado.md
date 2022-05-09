@@ -86,7 +86,9 @@ detalle; por ejemplo, ¿qué tan alto puede saltar el personaje? ¿Puede el pers
 caminar y correr?
 
 Ejemplo:
+
 Habilidades:
+
 i) La nave espacial se mueve girando hacia la izquierda y hacia la derecha y
 acelerando hacia adelante en la dirección que está mirando. No hay
 desaceleración; para detener o invertir la dirección, la nave espacial debe girar y
